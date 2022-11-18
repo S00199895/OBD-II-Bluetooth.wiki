@@ -25,3 +25,25 @@ Also using Google Maps, the users will have a GPS-type interface along with the 
 10. **Users can note ‘jobs’ that need to be done to their car**
 11. **‘Jobs’ will be linked to OBD data read in and matched**
 Users can enter their own notes on the maintenance of their car. If these problems are associated with a given OBD reading, the user will be informed of it
+
+# Wireframes  
+![image](https://user-images.githubusercontent.com/60254532/202769987-45a238fe-a2cb-4bb7-9e2c-10c09c1c3e93.png)  
+* Chosen readings displayed  
+
+![image](https://user-images.githubusercontent.com/60254532/202769780-834b1b21-3240-45f7-8b10-0d5bca4092b0.png)
+  
+* Warning for negative statistics
+  
+
+![image](https://user-images.githubusercontent.com/60254532/202769918-24c4841d-9910-4e34-8bb6-3d61bc397a27.png)
+  
+* Jobs listed, each can be clicked into for further details
+--------------------------------------------------------------------  
+
+![image](https://user-images.githubusercontent.com/60254532/202769663-3cb89148-73d3-415f-9f52-f2a79d69b57c.png)   
+  
+* Refuel linked to the fuel reading  
+
+![image](https://user-images.githubusercontent.com/60254532/202769855-38b1911b-76d4-4f9a-b06e-c5a4afabfa9f.png)
+  
+* Charts and statistics for the chosen reading. Warning for negative statistics
