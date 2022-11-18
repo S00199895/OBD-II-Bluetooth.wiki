@@ -8,7 +8,9 @@ I intend this application to assist drivers with their cars' maintenance. It con
 
 ![image](https://user-images.githubusercontent.com/60254532/202764041-221b0bcc-dd89-4d3c-9a8f-92a3a4a3a73e.png)
 
-
+* Android app connected by Bluetooth for displaying the OBD data  
+* Express.JS Node API for communicating with the Firestore database  
+* Firestore database for storing the past readings  
 
 
 
