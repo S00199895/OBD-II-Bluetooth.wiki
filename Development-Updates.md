@@ -1,3 +1,16 @@
+# Initial Research
+ I began with a python library to investigate how OBD scanners functioned for programs. 
+ 
+![image](https://user-images.githubusercontent.com/60254532/204623335-07dd72d1-b391-4bbf-bf3b-7b49636f6bd9.png)
+
+ I discovered the first PID per group of commands for the OBD Scanner was a bit array.
+ 
+![image](https://user-images.githubusercontent.com/60254532/204622757-680f0398-2771-46a6-814c-60e6c85c4875.png)
+ 
+ When run, this command returns a bit array, each representing the next 20 commands, and whether the car being tested supported
+them. 
+ A 1 in the first position suggests that PID 01 is supported and will return a value when run itself.
+
 # Week 14th - 20th November 2022
 ## 0.1.0 Test App
 ![image](https://user-images.githubusercontent.com/60254532/204619757-54d8c91e-8e4f-48a5-8a37-1acf31d7197e.png)
