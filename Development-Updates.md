@@ -29,3 +29,9 @@ Through Android Studio's integration with Google Firebase, I was able to push te
 This week I have focused on cleaning up the Main Activity in my project into cleaner methods to be called.
 
 I have also added the MP Android Charts library. I will be using it in future to present the statistics to the user.
+
+# Week 28th November - 4th December 2022
+I managed to set up my application so that it collects the RPM data into a list until the connection to the OBD reader is lost.
+ Then, it will format all of this data with their values and timestamps and push it to a Firestore database
+ 
+![image](https://user-images.githubusercontent.com/60254532/205157818-f335da85-209a-46a1-8328-434b3ddcd473.png)
