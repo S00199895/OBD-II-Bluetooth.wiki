@@ -35,3 +35,13 @@ I managed to set up my application so that it collects the RPM data into a list 
  Then, it will format all of this data with their values and timestamps and push it to a Firestore database
  
 ![image](https://user-images.githubusercontent.com/60254532/205157818-f335da85-209a-46a1-8328-434b3ddcd473.png)
+
+##  0.1.2 Firestore with Charts
+ This push, I updated the logic for the firestore sending and receiving data.
+ 
+![image](https://user-images.githubusercontent.com/60254532/205396135-34b39392-2265-42d5-bffe-155d50cf5cf8.png)
+
+ * The app will keep RPM data in a list until the connection to the OBD scanner is lost.
+ * The app will query the firestore database for RPM data, ordered by time ascending
+ * This data is then charted and displayed to the user.
+ This functionality will become setting the frequency of the lists to be displayed. I will have to implement constraints to retrieve the data from a day/week/month/etc. and calculate means for longer intervals.
