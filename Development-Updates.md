@@ -44,4 +44,16 @@ I managed to set up my application so that it collects the RPM data into a list 
  * The app will keep RPM data in a list until the connection to the OBD scanner is lost.
  * The app will query the firestore database for RPM data, ordered by time ascending
  * This data is then charted and displayed to the user.
- This functionality will become setting the frequency of the lists to be displayed. I will have to implement constraints to retrieve the data from a day/week/month/etc. and calculate means for longer intervals.
+ This functionality will become setting the frequency of the lists to be displayed. I will have to implement constraints to retrieve the data from a day/week/month/etc. and calculate means for longer intervals. 
+ 
+# Week 13th January - 20th January 2022 
+ 
+##  implemented new repository structure 
+ 
+For better efficiency with the Firestore Database, it was necessary to restructure the collection/document 
+structure in Firestore. The data is now structured by documents of the date containg subcollections of each reading type. 
+All data for that day is then stored within that collection. This makes it so that creating graphs by day or week will be 
+simpler and a more efficient process. 
+![image](https://user-images.githubusercontent.com/60254532/213262753-b4e5fb52-20e9-48c1-aa22-60e3c09f7b6c.png)
+
+  
