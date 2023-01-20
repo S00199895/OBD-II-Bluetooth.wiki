@@ -55,5 +55,20 @@ structure in Firestore. The data is now structured by documents of the date cont
 All data for that day is then stored within that collection. This makes it so that creating graphs by day or week will be 
 simpler and a more efficient process. 
 ![image](https://user-images.githubusercontent.com/60254532/213262753-b4e5fb52-20e9-48c1-aa22-60e3c09f7b6c.png)
+ 
+## 0.1.3 - implemented day/week/month intervals 
+ 
+For 0.1.3, I implemented time intervals for the graphs so that users can see their RPM on a daily, weekly, or monthly period. 
+![image](https://user-images.githubusercontent.com/60254532/213764319-346b44c2-0ec3-405d-91f4-79bf3df3a685.png) 
+ 
+This involved using the previously integrated new repository structure. It needed to be altereed further to use Firestore's 
+Timestamp data type. Instead of storing a String of the date, it was necessary to change this to a date that could be queried 
+by greater than or equal to a date - only retrieving the time period needed. 
+ ![image](https://user-images.githubusercontent.com/60254532/213764100-9ff4280d-3f6d-4557-986e-4e4ba09d65a1.png) 
+ 
 
-  
+For this to be achievable, I had to put a timestamp at the document level for a day alongside the collections of the reading types. 
+I found that these documents were 'Non-existent Ancestor documents', meaning they were only in place for the path's sake and could 
+not have fields themselves until set. 
+This structure meant to query by date, I did not have to go all the way down to the document level of the readings to get dates.
+ 
