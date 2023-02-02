@@ -72,7 +72,7 @@ I found that these documents were 'Non-existent Ancestor documents', meaning the
 not have fields themselves until set. 
 This structure means to query by date, I will not have to go all the way down to the document level of the readings to retrieve dates.
  
-# Week 21st - 28th January 2023 
+# Week 21st January - 28th January 2023 
  
 ## 0.2.0 - implemented multi-threading 
  
