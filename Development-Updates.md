@@ -46,7 +46,7 @@ I managed to set up my application so that it collects the RPM data into a list 
  * This data is then charted and displayed to the user.
  This functionality will become setting the frequency of the lists to be displayed. I will have to implement constraints to retrieve the data from a day/week/month/etc. and calculate means for longer intervals. 
  
-# Week 13th January - 20th January 2022 
+# Week 13th January - 20th January 2023 
  
 ##  implemented new repository structure 
  
@@ -71,6 +71,8 @@ For this to be achievable, I had to put a timestamp at the document level for a 
 I found that these documents were 'Non-existent Ancestor documents', meaning they were only in place for the path's sake and could 
 not have fields themselves until set. 
 This structure means to query by date, I will not have to go all the way down to the document level of the readings to retrieve dates.
+ 
+# Week 21st - 28th January 2023 
  
 ## 0.2.0 - implemented multi-threading 
  
