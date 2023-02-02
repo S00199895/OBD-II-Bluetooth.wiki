@@ -72,3 +72,12 @@ I found that these documents were 'Non-existent Ancestor documents', meaning the
 not have fields themselves until set. 
 This structure means to query by date, I will not have to go all the way down to the document level of the readings to retrieve dates.
  
+## 0.2.0 - implemented multi-threading 
+ 
+ For the application's needs, it is essential many readings can be obtained and displayed from the OBD 2 scanner at once.
+To do this, it was necessary to implement multi-threading.
+ #image 
+ 
+Multi-threading in applications makees it so that there are multiple threads of execution running simultaneously. In Java, I used
+the Executor class to run the RPM and Speed readings at once. As before, once the conenction is broken to the OBD 2 device, each of these executions do their own separate reads and writes to Firestore. 
+I opted to use the Executor class over the Thread class in Java. Though both create multiple threads of execution, the Executor class can be used with one class, whereas the Thread class must be extended by one class. This would mean I would require two classes for two threads. As I want to create one generic method for reading OBD 2 codes that can be passed different parameters, the Executor class makes more sense for my use case.
