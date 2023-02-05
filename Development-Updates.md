@@ -86,3 +86,20 @@ Multi-threading in applications makees it so that there are multiple threads of 
 the Executor class to run the RPM and Speed readings at once. As before, once the conenction is broken to the OBD 2 device, each of these executions do their own separate reads and writes to Firestore. 
  
 I opted to use the Executor class over the Thread class in Java. Though both create multiple threads of execution, the Executor class can be used with one class, whereas the Thread class must be extended by one class. This would mean I would require two classes for two threads. As I want to create one generic method for reading OBD 2 codes that can be passed different parameters, the Executor class makes more sense for my use case.
+ 
+# Week 2nd February - 8th 2023 
+ 
+## 0.2.1 - added 'jobs' notes functionality
+ 
+ This update adds notes functionality for the Jobs user stories. In future, these jobs will be linked to CEL warnings from the OBD 2 scanner.
+ 
+![image](https://user-images.githubusercontent.com/60254532/216837267-410830db-0f29-4bb4-9eab-b16ae0e0e064.png) 
+ 
+![image](https://user-images.githubusercontent.com/60254532/216837296-bde687e8-f572-41ea-ab7e-04977635abb9.png) 
+ 
+ 
+ * Jobs can be added with fields of title and content.
+ * The timestamp field is set automatically in the constructor.
+ * The full list of jobs is shown in a list view. These will be filtered in future updates.
+ * Jobs can be edited and saved again over the original.
+ * The notes use the SharedPreferences class in Java, using the local storage of the device to persist the notes.
