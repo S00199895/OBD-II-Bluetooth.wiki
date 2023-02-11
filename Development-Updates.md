@@ -87,7 +87,7 @@ the Executor class to run the RPM and Speed readings at once. As before, once th
  
 I opted to use the Executor class over the Thread class in Java. Though both create multiple threads of execution, the Executor class can be used with one class, whereas the Thread class must be extended by one class. This would mean I would require two classes for two threads. As I want to create one generic method for reading OBD 2 codes that can be passed different parameters, the Executor class makes more sense for my use case.
  
-# Week 2nd February - 8th 2023 
+# Week 2nd February - 8th February 2023 
  
 ## 0.2.1 - added 'jobs' notes functionality
  
@@ -102,4 +102,17 @@ I opted to use the Executor class over the Thread class in Java. Though both cre
  * The timestamp field is set automatically in the constructor.
  * The full list of jobs is shown in a list view. These will be filtered in future updates.
  * Jobs can be edited and saved again over the original.
- * The notes use the SharedPreferences class in Java, using the local storage of the device to persist the notes.
+ * The notes use the SharedPreferences class in Java, using the local storage of the device to persist the notes. 
+ 
+# Week 9th February - 15th February 2023 
+ 
+## 0.2.2 - added get DTC faults functionality 
+ 
+![image](https://user-images.githubusercontent.com/60254532/218273521-0cb9829b-96b7-47c9-a903-8d62d6c82bf5.png)
+ 
+This update adds the functionality to retrieve the Diagnostic trouble codes present in the car and show them in the
+format above as well as fixing an issue with the Jobs shared preferences. They will not be displayed to the user as yet, but in future updates they will be linked to the Jobs
+activity. 
+This functionality was not possible using the Java API I was using before this point. On GitHub I was able to find 
+another API based off of the API I was using that could retrieve the Diagnostic Trouble Codes. I will consider in 
+future updates whether to fully migrate to the new API for the reading commands.
