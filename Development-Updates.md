@@ -113,6 +113,7 @@ I opted to use the Executor class over the Thread class in Java. Though both cre
 This update adds the functionality to retrieve the Diagnostic trouble codes present in the car and show them in the
 format above as well as fixing an issue with the Jobs shared preferences. They will not be displayed to the user as yet, but in future updates they will be linked to the Jobs
 activity. 
+ 
 This functionality was not possible using the Java API I was using before this point. On GitHub I was able to find 
 another API based off of the API I was using that could retrieve the Diagnostic Trouble Codes. I will consider in 
 future updates whether to fully migrate to the new API for the reading commands.
