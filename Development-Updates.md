@@ -116,4 +116,14 @@ activity.
  
 This functionality was not possible using the Java API I was using before this point. On GitHub I was able to find 
 another API based off of the API I was using that could retrieve the Diagnostic Trouble Codes. I will consider in 
-future updates whether to fully migrate to the new API for the reading commands.
+future updates whether to fully migrate to the new API for the reading commands. 
+ 
+## implemented Stats Activity layout 
+ 
+In preparation for the statistics screen, to get an idea of what I wasnted to display, I created a wireframe for the screen including two graphs and two statistics. I will expand on this as the project progresses and I have access to more functionality through APIs. 
+ 
+Wireframe            |  Layout
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/219122255-ce69a72c-0e92-488a-960d-5578b54b547f.png)  |  ![image](https://user-images.githubusercontent.com/60254532/219122486-0d7826e2-37bf-4225-a95e-370b79dc2bda.png)
+ 
+I also set up the Roads API project on the Google Cloud Platform. The next step will be to implement this in  the app in real time to retrieve local speed limits.
