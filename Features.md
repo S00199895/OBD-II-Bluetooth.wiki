@@ -27,6 +27,12 @@ Also using Google Maps, the users will have a GPS-type interface along with the 
 Users can enter their own notes on the maintenance of their car. If these problems are associated with a given OBD reading, the user will be informed of it
 
 # Wireframes  
+ 
+ 
+![image](https://user-images.githubusercontent.com/60254532/219107377-2ae113d4-d3ed-44c1-838c-593c2603ebe6.png) 
+ 
+Stats Activity wireframe 
+ 
 ![image](https://user-images.githubusercontent.com/60254532/202769987-45a238fe-a2cb-4bb7-9e2c-10c09c1c3e93.png)  
 * Chosen readings displayed  
 
