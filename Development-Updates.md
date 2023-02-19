@@ -126,4 +126,13 @@ Wireframe            |  Layout
 :-------------------------:|:-------------------------:
 ![image](https://user-images.githubusercontent.com/60254532/219122255-ce69a72c-0e92-488a-960d-5578b54b547f.png)  |  ![image](https://user-images.githubusercontent.com/60254532/219122486-0d7826e2-37bf-4225-a95e-370b79dc2bda.png)
  
-I also set up the Roads API project on the Google Cloud Platform. The next step will be to implement this in  the app in real time to retrieve local speed limits.
+I also set up the Roads API project on the Google Cloud Platform. The next step will be to implement this in  the app in real time to retrieve local speed limits. 
+ 
+## 0.2.3 - implemented job linkage with DTCs 
+ 
+![image](https://user-images.githubusercontent.com/60254532/219974542-6d219445-89f9-431b-8dd3-1e6dd57a9c36.png)
+![image](https://user-images.githubusercontent.com/60254532/219974565-ccafb166-0c51-410d-9189-5faa888f338f.png)
+  
+This update follows on from 0.2.2 in linking the jobs to the DTCs retrieved. Once a similar job title is entered in, the application will search in the fault codes to find a potential match. The user will then be prompted to 'link' the two jobs. The fault code will then be added to the description. 
+ 
+In this update, the DTCs are displayed above the jobs. Currently, the DTCs and jobs are being passed with the Intent object to the EditJob Activity. This may be changed in the future into using fragments for convenience and a cleaner design.
