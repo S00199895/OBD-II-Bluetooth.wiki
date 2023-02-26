@@ -135,4 +135,17 @@ I also set up the Roads API project on the Google Cloud Platform. The next step 
   
 This update follows on from 0.2.2 in linking the jobs to the DTCs retrieved. Once a similar job title is entered in, the application will search in the fault codes to find a potential match. The user will then be prompted to 'link' the two jobs. The fault code will then be added to the description. 
  
-In this update, the DTCs are displayed above the jobs. Currently, the DTCs and jobs are being passed with the Intent object to the EditJob Activity. This may be changed in the future into using fragments for convenience and a cleaner design.
+In this update, the DTCs are displayed above the jobs. Currently, the DTCs and jobs are being passed with the Intent object to the EditJob Activity. This may be changed in the future into using fragments for convenience and a cleaner design. 
+ 
+# Week 16th February - 22nd February 2023 
+ 
+## 0.2.4 - implemented EmuService 
+ 
+This update worked on the emulator service for the OBD II readings. For convenience and demonstration's sake, it was necessary to implement some form of an emulator for the OBD II readings. The car used in this project did not yield many readings to choose from. I am adapting to this problem by the implementation of the new class EmuService. 
+ 
+This update changed the structure of the readings to be based on a service layer. Methods for retrieving speed and RPM will go through the OBD II library if the global variable emu is set to false. If true, the emulated readings are returned. Both speed and RPM's emulated readings are based in the Random class from Java. In a future update I will implement fuel to this emulation. 
+ 
+## implemented Fuel emulation 
+ 
+This update adds fuel to previously implemented EmuService (0.2.4). The fuel variable is based on a stopwatch created for this update. 
+Having researched my own car's Miles per Gallon or Specific Fuel Consumption (SFC) for a reasonably accurate emulation of fuel usage, the car will use 1 litre of fuel per 21 minutes with the speed emulation set between 50 and 80 kilometres per hour. This will then be wrote and read using the Shared Preferences class and persisted for when the app is opened again. The car being emulated has a fuel capacity of 45 litres and the variable will be based off of this.
