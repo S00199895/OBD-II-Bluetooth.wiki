@@ -143,7 +143,7 @@ In this update, the DTCs are displayed above the jobs. Currently, the DTCs and j
  
 This update worked on the emulator service for the OBD II readings. For convenience and demonstration's sake, it was necessary to implement some form of an emulator for the OBD II readings. The car used in this project did not yield many readings to choose from. I am adapting to this problem by the implementation of the new class EmuService. 
  
-This update changed the structure of the readings to be based on a service layer. Methods for retrieving speed and RPM will go through the OBD II library if the global variable emu is set to false. If true, the emulated readings are returned. Both speed and RPM's emulated readings are based in the Random class from Java. In a future update I will implement fuel to this emulation. 
+This update changed the structure of the readings to be based on a service layer. Methods for retrieving speed and RPM will go through the OBD II library in the newly created OBDService class if the global variable emu is set to false. If true, the emulated readings are returned from the EmuService. Both speed and RPM's emulated readings are based in the Random class from Java. The diagnostic trouble codes are retrieved as a hard-coded array of fault codes in the same format as before. In a future update I will implement fuel to this emulation. 
  
 ## implemented Fuel emulation 
  
