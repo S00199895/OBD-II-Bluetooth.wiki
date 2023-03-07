@@ -148,4 +148,13 @@ This update changed the structure of the readings to be based on a service layer
 ## implemented Fuel emulation 
  
 This update adds fuel to previously implemented EmuService (0.2.4). The fuel variable is based on a stopwatch created for this update. 
-Having researched my own car's Miles per Gallon or Specific Fuel Consumption (SFC) for a reasonably accurate emulation of fuel usage, the car will use 1 litre of fuel per 21 minutes with the speed emulation set between 50 and 80 kilometres per hour. This will then be wrote and read using the Shared Preferences class and persisted for when the app is opened again. The car being emulated has a fuel capacity of 45 litres and the variable will be based off of this.
+Having researched my own car's Miles per Gallon or Specific Fuel Consumption (SFC) for a reasonably accurate emulation of fuel usage, the car will use 1 litre of fuel per 21 minutes with the speed emulation set between 50 and 80 kilometres per hour. This will then be wrote and read using the Shared Preferences class and persisted for when the app is opened again. The car being emulated has a fuel capacity of 45 litres and the variable will be based off of this. 
+ 
+# 2nd March - 8th March 
+ 
+## implemented job severity 
+ 
+![image](https://user-images.githubusercontent.com/60254532/223406499-173c201c-6f90-436a-8ce1-46d90ba1fa8a.png)
+![image](https://user-images.githubusercontent.com/60254532/223406565-fa569539-809f-4e32-88de-3cc892c86ae1.png) 
+ 
+This update adds the functionalty of job importance/severity to the class and the interface. Inside the ListView, users can see the severity colour-coded in a list. Future updates will add an onscreen sort for severity and alphabetical. I have opted for the onscreen sort for persistent buttons as opposed to transient  as there are only two buttons. This update also adds the check boxes for the fault codes within the edit job activity. This will replace the job linkage text match from earlier updates.
