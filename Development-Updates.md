@@ -160,4 +160,14 @@ Checkboxes             |  Coloured importance levels
 
 
  
-This update adds the functionalty of job importance/severity to the class and the interface. Inside the ListView, users can see the severity colour-coded in a list. Future updates will add an onscreen sort for severity and alphabetical. I have opted for the onscreen sort for persistent buttons as opposed to transient  as there are only two buttons. This update also adds the check boxes for the fault codes within the edit job activity. This will replace the job linkage text match from earlier updates.
+This update adds the functionalty of job importance/severity to the class and the interface. Inside the ListView, users can see the severity colour-coded in a list. Future updates will add an onscreen sort for severity and alphabetical. I have opted for the onscreen sort for persistent buttons as opposed to transient  as there are only two buttons. This update also adds the check boxes for the fault codes within the edit job activity. This will replace the job linkage text match from earlier updates. 
+ 
+## 0.2.5 - added skeumorphic speed limits + functionality 
+ 
+Over the Speed Limit       |  Coloured importance levels
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/223839935-06729f70-ef6e-4651-8605-8001ed15062b.png)   |  ![image](https://user-images.githubusercontent.com/60254532/223839998-e9e7a047-0935-4338-8118-b944e29959f3.png)
+ 
+This update adds the aforementioned check boxes to replace the job linkage text match, but more importantly, it adds speed limit functionality. Due to cost restrictions, it will not be feasible for this project to use a mapping API such as Google's Roads API or HERE to retrieve the speed of the area using the user's live location. The speed limits for these purposes will be emulated. The service will cycle through the most common speed limits, displaying them on the screen clearly, at a 10 second interval and alert the user with a Toast message and a vibrate that they are over the speed limit. I opted for a less heavy vibrate so as to not distract the user from driving in this scenario. 
+ 
+I opted to the change the colour from green to yellow from the last update as green suggests that is not important. Though it is set to 'Low' importance, yellow suggests more of a warning to the user than green suggesting it is safe.
