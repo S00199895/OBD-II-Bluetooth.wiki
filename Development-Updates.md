@@ -153,8 +153,11 @@ Having researched my own car's Miles per Gallon or Specific Fuel Consumption (SF
 # 2nd March - 8th March 
  
 ## implemented job severity 
- 
-![image](https://user-images.githubusercontent.com/60254532/223406499-173c201c-6f90-436a-8ce1-46d90ba1fa8a.png)
-![image](https://user-images.githubusercontent.com/60254532/223406565-fa569539-809f-4e32-88de-3cc892c86ae1.png) 
+
+Checkboxes             |  Coloured importance levels
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/223406499-173c201c-6f90-436a-8ce1-46d90ba1fa8a.png)  |  ![image](https://user-images.githubusercontent.com/60254532/223406565-fa569539-809f-4e32-88de-3cc892c86ae1.png) 
+
+
  
 This update adds the functionalty of job importance/severity to the class and the interface. Inside the ListView, users can see the severity colour-coded in a list. Future updates will add an onscreen sort for severity and alphabetical. I have opted for the onscreen sort for persistent buttons as opposed to transient  as there are only two buttons. This update also adds the check boxes for the fault codes within the edit job activity. This will replace the job linkage text match from earlier updates.
