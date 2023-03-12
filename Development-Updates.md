@@ -150,7 +150,7 @@ This update changed the structure of the readings to be based on a service layer
 This update adds fuel to previously implemented EmuService (0.2.4). The fuel variable is based on a stopwatch created for this update. 
 Having researched my own car's Miles per Gallon or Specific Fuel Consumption (SFC) for a reasonably accurate emulation of fuel usage, the car will use 1 litre of fuel per 21 minutes with the speed emulation set between 50 and 80 kilometres per hour. This will then be wrote and read using the Shared Preferences class and persisted for when the app is opened again. The car being emulated has a fuel capacity of 45 litres and the variable will be based off of this. 
  
-# 2nd March - 8th March 
+# Week 2nd March - 8th March 2023
  
 ## implemented job severity 
 
@@ -170,4 +170,14 @@ Over the Speed Limit       |  Coloured importance levels
  
 This update adds the aforementioned check boxes to replace the job linkage text match, but more importantly, it adds speed limit functionality. Due to cost restrictions, it will not be feasible for this project to use a mapping API such as Google's Roads API or HERE to retrieve the speed of the area using the user's live location. The speed limits for these purposes will be emulated. The service will cycle through the most common speed limits, displaying them on the screen clearly, at a 10 second interval and alert the user with a Toast message and a vibrate that they are over the speed limit. I opted for a less heavy vibrate so as to not distract the user from driving in this scenario. 
  
-I opted to the change the colour from green to yellow from the last update as green suggests that is not important. Though it is set to 'Low' importance, yellow suggests more of a warning to the user than green suggesting it is safe.
+I opted to the change the colour from green to yellow from the last update as green suggests that is not important. Though it is set to 'Low' importance, yellow suggests more of a warning to the user than green suggesting it is safe. 
+ 
+# Week 9th - 15th March 2023 
+ 
+## 0.2.6 - Jobs screen 
+ 
+Jobs screen       |  Edit jobs screen
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/224551758-1e0019d6-d542-421f-bd38-22c2afb5fc43.png)   |  ![image](https://user-images.githubusercontent.com/60254532/224551778-178cdd9c-6005-4cec-98af-ac768698cf36.png) 
+ 
+This update adds perceivablity and a sorting feature to the two job related screens. Jobs can now be sorted by importance and alphabetically ascending and descending. Textviews were added for perceivability, as well as placeholder 'hint' text in the edit screen. Affordance and confirmation features such as a back to jobs function will have to be implemented as well as an 'X jobs selected' for the edit jobs screen. Hints and help buttons may be added for final versions of this screen.
