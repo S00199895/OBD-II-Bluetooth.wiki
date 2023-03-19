@@ -180,4 +180,16 @@ Jobs screen       |  Edit jobs screen
 :-------------------------:|:-------------------------:
 ![image](https://user-images.githubusercontent.com/60254532/224551758-1e0019d6-d542-421f-bd38-22c2afb5fc43.png)   |  ![image](https://user-images.githubusercontent.com/60254532/224551778-178cdd9c-6005-4cec-98af-ac768698cf36.png) 
  
-This update adds perceivablity and a sorting feature to the two job related screens. Jobs can now be sorted by importance and alphabetically ascending and descending. Textviews were added for perceivability, as well as placeholder 'hint' text in the edit screen. Affordance and confirmation features such as a back to jobs function will have to be implemented as well as an 'X jobs selected' for the edit jobs screen. Hints and help buttons may be added for final versions of this screen.
+This update adds perceivablity and a sorting feature to the two job related screens. Jobs can now be sorted by importance and alphabetically ascending and descending. Textviews were added for perceivability, as well as placeholder 'hint' text in the edit screen. Affordance and confirmation features such as a back to jobs function will have to be implemented as well as an 'X jobs selected' for the edit jobs screen. Hints and help buttons may be added for final versions of this screen. 
+ 
+# Week 16th - 22nd March 2023 
+ 
+## 0.2.7 - implementing fuel screen 
+ 
+Fuel screen       |  Resolved Jobs
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/226195279-46baf29e-369e-474d-bd65-f17bea80db0b.png)   |  ![image](https://user-images.githubusercontent.com/60254532/226195452-acc1ebe5-8c99-4047-a700-984c386bead0.png) 
+ 
+This update and the previous "implemented resolved jobs" update add the new Fuel screen and resolved jobs tab respectively. The Resolved/Active Jobs had to be implemented using Fragments, Tabbed Views and ViewPager. The Tabbed view controlled the ViewPager with showed the Fragment in use. Fragments in Android development refer to responsive screens that can be reused and put inside an Activity, which I use for each of my screens. Fragments are a new alternative to Activities for screens and viewws such as this, though they can be more difficult to implement. A similar tabbed view will be implemented for the applciation's main navigation. 
+ 
+The new Fuel screen adds a new bar chart showing Fuel usage over the last 7 days. This data is being stored locally from logic inside of the Main Activity. The distance is calculated from the Emulated Speed and a timer showing the trip distance. Having the car's estimated fuel consumption, the fuel can be manipulated accurately based on the Emulated values. This data gets passed into the Fuel Activity for further processing, and to be displayed on the graph. Above the graph, the Average fuel efficiency for the week as well as the Total distance travelled is shown to the user. The top of the page will have an indicator in future updates after boundaries for these indicators have been decided.
