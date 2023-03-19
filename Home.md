@@ -6,10 +6,8 @@ I intend this application to assist drivers with their cars' maintenance. It con
 
 # High Level Architecture Diagram  
 
-![image](https://user-images.githubusercontent.com/60254532/202764041-221b0bcc-dd89-4d3c-9a8f-92a3a4a3a73e.png)
-
+![image](https://user-images.githubusercontent.com/60254532/226204770-1cde4754-79b4-4bf0-8f67-0c35dfe3e306.png)
 * Android app connected by Bluetooth for displaying the OBD data  
-* Express.JS Node API for communicating with the Firestore database  
 * Firestore database for storing the past readings  
 
 
