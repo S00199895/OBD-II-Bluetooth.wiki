@@ -172,7 +172,7 @@ This update adds the aforementioned check boxes to replace the job linkage text 
  
 I opted to the change the colour from green to yellow from the last update as green suggests that is not important. Though it is set to 'Low' importance, yellow suggests more of a warning to the user than green suggesting it is safe. 
  
-# Week 9th - 15th March 2023 
+# Week 9th March - 15th March 2023 
  
 ## 0.2.6 - Jobs screen 
  
@@ -182,7 +182,7 @@ Jobs screen       |  Edit jobs screen
  
 This update adds perceivablity and a sorting feature to the two job related screens. Jobs can now be sorted by importance and alphabetically ascending and descending. Textviews were added for perceivability, as well as placeholder 'hint' text in the edit screen. Affordance and confirmation features such as a back to jobs function will have to be implemented as well as an 'X jobs selected' for the edit jobs screen. Hints and help buttons may be added for final versions of this screen. 
  
-# Week 16th - 22nd March 2023 
+# Week 16th March - 22nd March 2023 
  
 ## 0.2.7 - implementing fuel screen 
  
@@ -192,4 +192,30 @@ Fuel screen       |  Resolved Jobs
  
 This update and the previous "implemented resolved jobs" update add the new Fuel screen and resolved jobs tab respectively. The Resolved/Active Jobs had to be implemented using Fragments, Tabbed Views and ViewPager. The Tabbed view controlled the ViewPager with showed the Fragment in use. Fragments in Android development refer to responsive screens that can be reused and put inside an Activity, which I use for each of my screens. Fragments are a new alternative to Activities for screens and viewws such as this, though they can be more difficult to implement. A similar tabbed view will be implemented for the applciation's main navigation. 
  
-The new Fuel screen adds a new bar chart showing Fuel usage over the last 7 days. This data is being stored locally from logic inside of the Main Activity. The distance is calculated from the Emulated Speed and a timer showing the trip distance. Having the car's estimated fuel consumption, the fuel can be manipulated accurately based on the Emulated values. This data gets passed into the Fuel Activity for further processing, and to be displayed on the graph. Above the graph, the Average fuel efficiency for the week as well as the Total distance travelled is shown to the user. The top of the page will have an indicator in future updates after boundaries for these indicators have been decided.
+The new Fuel screen adds a new bar chart showing Fuel usage over the last 7 days. This data is being stored locally from logic inside of the Main Activity. The distance is calculated from the Emulated Speed and a timer showing the trip distance. Having the car's estimated fuel consumption, the fuel can be manipulated accurately based on the Emulated values. This data gets passed into the Fuel Activity for further processing, and to be displayed on the graph. Above the graph, the Average fuel efficiency for the week as well as the Total distance travelled is shown to the user. The top of the page will have an indicator in future updates after boundaries for these indicators have been decided. 
+ 
+# Week 23rd March - 29th March 2023 
+
+## implemented LinkedBlockingQueue 
+ 
+![image](https://user-images.githubusercontent.com/60254532/231187351-865bf607-2f34-4f34-9015-583eb79dd5b9.png)
+ 
+The LinkedBlockingQueue structure in Java allows for a Collection with a maximum capacity. The queue can be polled, to remove the head, and offered to append onto the tail. This queue structure allows for my implementation of the last 7 days of fuel data. The Main Activity contains the logic to deal with different queue lengths, and manipulate it as such. Once the queue reaches its max capacity of 7, the oldest will be removed and the new day will be offered. This simulates the 7 day cycles that the app displays. 
+ 
+# Week 30th March - 5th April 
+ 
+## 0.3.0 - implemented main navigation 
+ 
+![image](https://user-images.githubusercontent.com/60254532/231188786-dafafc9f-0567-4da4-a628-de21612c7fb7.png)
+ 
+Up to this point in the development, it was only possible to navigate from the home screen to any of the others and back. This update allows users to navigate through any of the pages freely. This was achieved through the Intent class, as this application is structured by different Activity classes. The fault codes and SFC collections must be passed to the other screens to maintain the functionality no matter what screen is navigated to. 
+ 
+# Week 6th April - 12th April 
+ 
+## 0.3.1 - implemented value efficiency checks 
+ 
+Fuel screen       |  Stats Screen
+:-------------------------:|:-------------------------:
+![image](https://user-images.githubusercontent.com/60254532/231190207-443f9f96-7bfd-40e3-a2fc-a289b3097e38.png)   |  ![image](https://user-images.githubusercontent.com/60254532/231190267-bd6a98f9-1cfb-4871-a07f-e256c7ef5930.png)
+ 
+This update adds the threshold checks for the user's data. The intended purpose of this application is for drivers to improve their habits and in turn, their car's health. Within the fuel screen, users are now immediately shown through colour coded messages what their general fuel efficiency is. And in the stats screen, users are warned if their RPM or Speed are too high, and how they should correct both. Users are also shown a horizontal red line across the stats screen graphs to give them a visual representation of their high readings.
