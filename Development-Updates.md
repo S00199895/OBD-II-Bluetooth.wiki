@@ -218,4 +218,12 @@ Fuel screen       |  Stats Screen
 :-------------------------:|:-------------------------:
 ![image](https://user-images.githubusercontent.com/60254532/231190207-443f9f96-7bfd-40e3-a2fc-a289b3097e38.png)   |  ![image](https://user-images.githubusercontent.com/60254532/231190267-bd6a98f9-1cfb-4871-a07f-e256c7ef5930.png)
  
-This update adds the threshold checks for the user's data. The intended purpose of this application is for drivers to improve their habits and in turn, their car's health. Within the fuel screen, users are now immediately shown through colour coded messages what their general fuel efficiency is. And in the stats screen, users are warned if their RPM or Speed are too high, and how they should correct both. Users are also shown a horizontal red line across the stats screen graphs to give them a visual representation of their high readings.
+This update adds the threshold checks for the user's data. The intended purpose of this application is for drivers to improve their habits and in turn, their car's health. Within the fuel screen, users are now immediately shown through colour coded messages what their general fuel efficiency is. And in the stats screen, users are warned if their RPM or Speed are too high, and how they should correct both. Users are also shown a horizontal red line across the stats screen graphs to give them a visual representation of their high readings. 
+ 
+## 0.4.0 - styling and fixes 
+ 
+This update adds styling to the app per a colour scheme I decided for best contrast and usability in the app. The added tutorial modal pop-up informs the user on features that may be useful to them throughout the app as well as an overview of the app's functionality.
+ 
+## 0.4.1 - Instrumented tests 
+ 
+Instrumented tests in Android Studio are akin to workflow tests where the interface can be accessed for the test. I considered unit testing at first, but using Espresso and Android Testx frameworks for Instrumented tests allowed for more in-depth testing.
